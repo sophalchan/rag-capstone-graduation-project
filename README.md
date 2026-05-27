@@ -1,10 +1,12 @@
 # Advanced RAG Capstone Syllabus Project
 
-Semester-long graduation project specification for final-year AI Engineering teams (3-4 students), focused on building and comparing:
+A **runnable** graduation-project guide for building AI systems that **search documents first, then answer**—with a full 16-week plan and one-command syllabus generation.
 
-1. Naive RAG baseline
-2. Advanced RAG (query rewriting, hybrid retrieval, reranking)
-3. Modular GraphRAG (knowledge graph + vector retrieval)
+Three levels covered in the specification:
+
+1. Basic search-and-answer (baseline)
+2. Advanced search (better questions, keyword + meaning search, re-ranking)
+3. Graph-style retrieval (facts linked in a knowledge map + search)
 
 ## Project contents
 
