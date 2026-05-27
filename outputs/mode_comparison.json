@@ -1,0 +1,53 @@
+[
+  {
+    "question": "How should teams handle the first hour of a security incident?",
+    "modes": {
+      "naive": {
+        "top_title": "Incident Response: First Hour Checklist",
+        "top_score": 0.2773090922838256
+      },
+      "advanced": {
+        "top_title": "Incident Response: First Hour Checklist",
+        "top_score": 0.5342
+      },
+      "graph": {
+        "top_title": "Incident Response: First Hour Checklist",
+        "top_score": 0.5342
+      }
+    }
+  },
+  {
+    "question": "What governance is required for production RAG?",
+    "modes": {
+      "naive": {
+        "top_title": "RAG Deployment Governance",
+        "top_score": 0.3405027282451013
+      },
+      "advanced": {
+        "top_title": "RAG Deployment Governance",
+        "top_score": 0.472
+      },
+      "graph": {
+        "top_title": "RAG Deployment Governance",
+        "top_score": 0.472
+      }
+    }
+  },
+  {
+    "question": "How do we prioritize server tickets?",
+    "modes": {
+      "naive": {
+        "top_title": "Server Ticket Prioritization Matrix",
+        "top_score": 0.18718237139326493
+      },
+      "advanced": {
+        "top_title": "Server Ticket Prioritization Matrix",
+        "top_score": 0.2272
+      },
+      "graph": {
+        "top_title": "Server Ticket Prioritization Matrix",
+        "top_score": 0.2272
+      }
+    }
+  }
+]

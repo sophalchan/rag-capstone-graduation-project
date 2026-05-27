@@ -1,0 +1,62 @@
+[
+  {
+    "id": "doc-001",
+    "title": "Incident Response: First Hour Checklist",
+    "category": "Cybersecurity",
+    "text": "In the first hour of an incident, confirm scope, isolate affected assets, preserve volatile evidence, and assign roles. Communication logs must be timestamped. Any containment action should balance business continuity with forensic integrity."
+  },
+  {
+    "id": "doc-002",
+    "title": "Zero Trust Network Segmentation Policy",
+    "category": "Cybersecurity",
+    "text": "Zero trust segmentation enforces least privilege between workloads. East-west traffic must be authenticated and authorized using identity-aware policies. Monitoring should include denied flow analysis and policy drift alerts."
+  },
+  {
+    "id": "doc-003",
+    "title": "RAG Deployment Governance",
+    "category": "AI/ML",
+    "text": "A production RAG system requires citation checks, prompt-injection filters, and retrieval observability. Teams should version prompts, embeddings, and data sources. Model outputs must include confidence and source references."
+  },
+  {
+    "id": "doc-004",
+    "title": "Prompt Injection Mitigation Guide",
+    "category": "AI/ML",
+    "text": "Prompt injection defense combines input sanitization, tool permission boundaries, and context isolation. Retrieved instructions from untrusted sources must not override system policies. Use explicit refusal patterns for high-risk commands."
+  },
+  {
+    "id": "doc-005",
+    "title": "Feature Store Data Quality Controls",
+    "category": "Data Science and Analyst",
+    "text": "Feature stores should enforce freshness checks, null ratio thresholds, and schema compatibility tests. Every feature should have ownership metadata and lineage. Backfills must be reproducible and auditable."
+  },
+  {
+    "id": "doc-006",
+    "title": "Model Monitoring in Production",
+    "category": "Data Science and Analyst",
+    "text": "Model monitoring tracks drift, performance decay, and alert fatigue. Teams should monitor both input distribution shifts and outcome quality metrics. Retraining triggers must be tied to measurable thresholds."
+  },
+  {
+    "id": "doc-007",
+    "title": "Access Control for AD Operations",
+    "category": "IT/IoT",
+    "text": "Active Directory operations should use role-based groups and just-in-time elevation. Service accounts must follow password rotation standards. All account disable events should be linked to HR offboarding tickets."
+  },
+  {
+    "id": "doc-008",
+    "title": "Server Ticket Prioritization Matrix",
+    "category": "IT/IoT",
+    "text": "Tickets are prioritized by business impact and urgency. Critical incidents involve production outage, security risk, or regulatory exposure. SLA clocks pause only with approved customer dependency evidence."
+  },
+  {
+    "id": "doc-009",
+    "title": "Manufacturing Traceability Baseline",
+    "category": "Manufacturing",
+    "text": "Traceability requires lot-level material tracking, operator sign-off, and revision-controlled work instructions. Deviations must be documented with root cause and corrective action before release."
+  },
+  {
+    "id": "doc-010",
+    "title": "Research Data Reproducibility Standard",
+    "category": "Research and Academic",
+    "text": "Research reproducibility requires dataset versioning, fixed random seeds, and environment capture. Publications should include methods, limitations, and evaluation details sufficient for independent replication."
+  }
+]

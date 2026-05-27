@@ -1,42 +1,39 @@
-# Advanced RAG Capstone Syllabus Project
+# Multi-Stage RAG Assistant
 
-A **runnable** graduation-project guide for building AI systems that **search documents first, then answer**—with a full 16-week plan and one-command syllabus generation.
+Runnable Python project that compares **three retrieval styles** on the same knowledge base:
 
-Three levels covered in the specification:
+| Mode | What it does |
+|------|----------------|
+| **naive** | Search documents once, return top matches |
+| **advanced** | Rewrite the question, search, then rerank results |
+| **graph** | Advanced search + expand related docs via a small knowledge graph |
 
-1. Basic search-and-answer (baseline)
-2. Advanced search (better questions, keyword + meaning search, re-ranking)
-3. Graph-style retrieval (facts linked in a knowledge map + search)
-
-## Project contents
-
-- `src/capstone_syllabus.py` - syllabus/specification generator
-- `scripts/generate_syllabus.py` - writes final document
-- `outputs/GRADUATION_PROJECT_SYLLABUS.md` - generated final specification
-
-## Generate syllabus
+## Quick start
 
 ```bash
-cd projects/rag-capstone-graduation-project
-python scripts/generate_syllabus.py
+git clone https://github.com/sophalchan/rag-capstone-graduation-project.git
+cd rag-capstone-graduation-project
+python -m venv .venv && source .venv/bin/activate
+pip install -r requirements.txt
+python scripts/run_demo.py
+python app.py
 ```
 
-## Scope and rigor
+```bash
+curl -X POST http://localhost:8093/ask \
+  -H "Content-Type: application/json" \
+  -d '{"question":"How to mitigate prompt injection in RAG?","mode":"graph"}'
+```
 
-The specification enforces:
+## Project layout
 
-- multimodal ingestion (PDF text, tables, charts/OCR)
-- hybrid dense+sparse retrieval
-- Neo4j graph storage with GraphRAG planning
-- strict Ragas/TruLens quantitative evaluation
-- 16-week milestone structure and grading rubric
-
-## Suggested technology stack
-
-- Orchestration: LangChain or LlamaIndex
-- Vector DB: Milvus or Qdrant
-- Sparse search: BM25 / Elasticsearch
-- Reranking: Cross-encoders or Cohere Rerank
-- Knowledge Graph: Neo4j
+| Path | Role |
+|------|------|
+| `data/knowledge_base.json` | 10 domain documents (security, AI/ML, IT, data science) |
+| `src/retriever.py` | TF-IDF search + NetworkX graph |
+| `src/pipeline.py` | Naive / advanced / graph orchestration |
+| `scripts/run_demo.py` | Print answers for all three modes |
+| `scripts/compare_modes.py` | JSON report comparing modes |
+| `app.py` | Flask API on port **8093** |
 
 **Author:** Sophal Chan

@@ -1,1 +1,4 @@
-pyyaml>=6.0
+flask>=3.0.0
+scikit-learn>=1.5.0
+numpy>=1.26.0
+networkx>=3.3
